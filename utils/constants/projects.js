@@ -1,0 +1,42 @@
+export default [
+  {
+    id: 'not-humble',
+    title: 'NOT HUMBLE',
+    category: 'PEI Seafood',
+    year: '2019',
+    video: '/videos/featured-video.mp4',
+    description: 'A cinematic showcase of premium seafood from Prince Edward Island.',
+  },
+  {
+    id: '50-beaches',
+    title: '50 BEACHES',
+    category: 'Travel',
+    year: '2020',
+    video: '/videos/50-beaches.mp4',
+    description: 'An immersive journey through the most beautiful beaches around the world.',
+  },
+  {
+    id: 'it-takes-an-island',
+    title: 'IT TAKES AN ISLAND',
+    category: 'Documentary',
+    year: '2021',
+    video: '/videos/it-takes-an-island.mp4',
+    description: 'A deep dive into the lives and stories of island communities.',
+  },
+  {
+    id: 'easy',
+    title: 'EASY',
+    category: 'Music Video',
+    year: '2022',
+    video: '/videos/easy.mp4',
+    description: 'A high-end music video production featuring smooth transitions and cinematic motion.',
+  },
+  {
+    id: 'make-it-zero',
+    title: 'MAKE IT ZERO',
+    category: 'Commercial',
+    year: '2023',
+    video: '/videos/make-it-zero.mp4',
+    description: 'A bold commercial campaign highlighting technical precision and modern design.',
+  },
+];
